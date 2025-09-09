@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8" />
+
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <title>Shelfer's Haven</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css" />
+
+    <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style> 
+
+        body {
+
+            background-image: url("https://cdn.prod.website-files.com/604a97c70aee09eed25ce991/61897a35583a9b51db018d3e_MartinPublicSeating-97560-Importance-School-Library-blogbanner1.jpg");   background-repeat: no-repeat; background-size: cover; background-attachment: fixed; font-style: italic; color: white; padding: 20px;  font-family: sans-serif;
+
+        }
+
+        .bck {
+
+		background-color: rgba(255, 255, 255, 0.5); padding: 20px; border-radius: 20px; margin: 20px;
+
+        }
+
+        .bck2 {
+
+            background-image: linear-gradient(black, white); border-radius: 20px;
+
+        }
+
+    </style>
+
+</head>
+
+<body class="container mt-4"> 
+    
+    <script type="py" src="Main.py"></script>
+
+    <div class="bck2">
+    
+        <div class="text-center text-dark p-3 rounded">
+
+            <h1 id="storename" class="bck"></h1>
+
+            <b>
+
+            <p id="ownername"></p>
+
+            <p id="yearfounded"></p>
+
+            </b>
+
+        </div>
+
+    </div>
+
+    <div class="card mt-4">
+
+        <div class = "card-header bg-dark">
+
+            <center>
+
+                <h4 style="color: white; ">Features Books</h4>
+
+                <br><br>
+
+                <table class="table table-bordered table-striped table-hover">
+
+                    <thead class="table-dark">
+
+                        <tr>
+
+                            <th class="text-center align-middle">Title</th>
+                         
+                            <th class="text-center align-middle">Price</th>
+
+                        </tr>
+
+                    </thead>
+
+                        <tr>
+
+                            <td class="text-center align-middle">
+                                
+                                Atomic Habits
+
+                                <img src="https://m.media-amazon.com/images/I/51-nXsSRfZL._SX328_BO1,204,203,200_.jpg" alt="Atomic Habits" width="100" height="150">
+
+                            </td>
+
+                            <td class="text-center align-middle" id="cost_1"></td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td class="text-center align-middle">
+                                
+                                The Hobbit
+                            
+                                <img src="https://m.media-amazon.com/images/I/51EstVXM1UL._SX331_BO1,204,203,200_.jpg" alt="The Hobbit" width="100" height="150">
+                            
+                            </td>
+
+                            <td class="text-center align-middle" id="cost_2"></td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td class="text-center align-middle">
+                                
+                                Fahrenheit 451
+                            
+                                <img src="https://upload.wikimedia.org/wikipedia/en/d/db/Fahrenheit_451_1st_ed_cover.jpg" alt="Fahrenheit 451" width="100" height="150">
+                                
+                            </td>
+
+                            <td class="text-center align-middle" id="cost_3"></td>
+
+                        </tr>
+
+                </table>
+
+                <h6 style="color: white; " id="tax"></h6>
+            
+            </center>
+
+
+        </div>
+
+    </div>
+
+    <br><br><br>
+    
+</body>
+
+</html>
